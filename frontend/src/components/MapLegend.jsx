@@ -295,9 +295,9 @@ export default function MapLegend({ mode = "library_status", embedded = false })
           </div>
 
           <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-            <Row label="Good" icon={<DownloadDot haloColor={COLORS.download.Good} />} />
-            <Row label="Moderate" icon={<DownloadDot haloColor={COLORS.download.Moderate} />} />
-            <Row label="Bad" icon={<DownloadDot haloColor={COLORS.download.Bad} />} />
+            <Row label="Good (>10 Mbps)" icon={<DownloadDot haloColor={COLORS.download.Good} />} />
+            <Row label="Moderate (2-10 Mbps)" icon={<DownloadDot haloColor={COLORS.download.Moderate} />} />
+            <Row label="Bad (<2 Mbps)" icon={<DownloadDot haloColor={COLORS.download.Bad} />} />
             <Row label="Unknown" icon={<DownloadDot haloColor={COLORS.download.Unknown} />} />
           </div>
         </div>

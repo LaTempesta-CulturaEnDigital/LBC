@@ -950,9 +950,9 @@ export default function MenuLateral({
                         }}
                       >
                         {[
-                          { label: "Slow (<2 Mbps)", color: "#F82055", value: s.dlRed },
-                          { label: "Moderate (2-10 Mbps)", color: "#F9A825", value: s.dlOrange },
                           { label: "Good (>10 Mbps)", color: "#3ED896", value: s.dlGreen },
+                          { label: "Moderate (2-10 Mbps)", color: "#F9A825", value: s.dlOrange },
+                          { label: "Bad (<2 Mbps)", color: "#F82055", value: s.dlRed },
                         ].map((item) => (
                           <div
                             key={item.label}
@@ -1389,9 +1389,9 @@ export default function MenuLateral({
                         }}
                       >
                         {[
-                          { label: "Slow (<2 Mbps)", color: "#F82055", value: s.dlRed },
-                          { label: "Moderate (2-10 Mbps)", color: "#F9A825", value: s.dlOrange },
                           { label: "Good (>10 Mbps)", color: "#3ED896", value: s.dlGreen },
+                          { label: "Moderate (2-10 Mbps)", color: "#F9A825", value: s.dlOrange },
+                          { label: "Bad (<2 Mbps)", color: "#F82055", value: s.dlRed },
                         ].map((item) => (
                           <div
                             key={item.label}
