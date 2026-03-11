@@ -130,12 +130,12 @@ export default function Home() {
           : 0;
 
         const internetPercentage = totalLibraries > 0
-          ? ((internetYes / totalLibraries) * 100).toFixed(1)
-          : "0.0";
+          ? Math.round((internetYes / totalLibraries) * 100)
+          : "0";
 
         const digitalTrainingPercentage = totalLibraries > 0
-          ? ((digitalTrainingYes / totalLibraries) * 100).toFixed(1)
-          : "0.0";
+          ? Math.round((digitalTrainingYes / totalLibraries) * 100)
+          : "0";
 
         setStats({
           librariesConnected: internetYes,
@@ -167,9 +167,9 @@ export default function Home() {
   };
 
   const connectedFormatted = formatK(stats?.librariesConnected || 0);
-    const internetPercentage = stats?.internetPercentage || "0.0";
+    const internetPercentage = stats?.internetPercentage || "0";
   const dslFormatted = formatK(stats?.librariesDSL || 0);
-  const digitalTrainingPercentage = stats?.digitalTrainingPercentage || "0.0";
+  const digitalTrainingPercentage = stats?.digitalTrainingPercentage || "0";
 
   return (
     <div className="min-h-screen bg-gray-50" style={{ paddingTop: "80px" }}>
@@ -249,7 +249,7 @@ export default function Home() {
             number={isLoading ? "..." : String(stats?.happyPercentage || 0)}
             unit="%"
             description="of libraries are happy with their connection"
-            text={<span>55% of libraries are happy with their connection</span>}
+            text={<span>{String(stats?.happyPercentage || 0)}% of libraries are happy with their connection</span>}
             link="/map?filter=perceived_quality"
             linkText="Explore perceived quality"
             imagePath="/img/Grupo 52.png"
