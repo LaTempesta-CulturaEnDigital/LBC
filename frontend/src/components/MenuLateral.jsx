@@ -1001,12 +1001,12 @@ export default function MenuLateral({
     <div
       style={{
         position: "absolute",
-        top: "50%",
+        top: "51%",
         transform: "translateY(-50%)",
         left: "0.875rem",
         width: `calc(${PANEL_WIDTH_REM}rem + ${TAB_WIDTH_REM}rem)`,
-        height: "78vh",
-        maxHeight: "78vh",
+        height: "80vh",
+        maxHeight: "80vh",
         zIndex: 10,
         overflow: "visible",
       }}
@@ -1030,12 +1030,11 @@ export default function MenuLateral({
         }}
       >
         <img
-          src="/img/menuLateral/arrowDropDown.png"
+          src="/img/menuLateral/icon-chevron-left.svg"
           alt={isOpen ? "Close menu" : "Open menu"}
           style={{
-            width: "0.875rem",
-            height: "0.875rem",
-            filter: "invert(1)",
+            width: "18px",
+            height: "18px",
             transform: arrowRotate,
             transition: "transform 0.3s ease",
             display: "block",

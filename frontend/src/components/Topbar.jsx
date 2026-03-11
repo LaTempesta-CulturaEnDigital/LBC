@@ -152,23 +152,28 @@ export default function Topbar() {
         >
           Explore LBC Map
           <img
-            src="/img/Icon core-arrow-circle-right.png"
+            src="/img/icon-arrow-circle-right-red.svg"
             alt="Arrow"
             style={styles.arrowIcon}
           />
         </a>
       ) : (
         <>
-          <a href="/map" style={styles.navLinkRed}>
+          <a
+            href="/map" 
+            style={{
+              ...styles.navLinkRed, 
+              display: "flex",
+              alignItems: "center",
+              gap: "8px",
+            }}>
             Explore LBC Map
-          </a>
-          <a href="/map" style={styles.arrowButton}>
             <img
-              src="/img/Icon core-arrow-circle-right.png"
+              src="/img/icon-arrow-circle-right-red.svg"
               alt="Arrow"
               style={styles.arrowIcon}
             />
-          </a>
+          </a> 
         </>
       )}
     </>
@@ -324,12 +329,12 @@ const styles = {
     padding: 0,
     display: "flex",
     alignItems: "center",
-    width: "16px",
-    height: "16px",
+    width: "20px",
+    height: "20px",
   },
   arrowIcon: {
-    width: "16px",
-    height: "16px",
+    width: "20px",
+    height: "20px",
     opacity: 1,
   },
 

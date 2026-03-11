@@ -192,7 +192,7 @@ export default function Home() {
               <a href="/map" style={styles.exploreButton}>
                 <span style={styles.exploreButtonText}>Explore LBC Map</span>
                 <img
-                  src="/img/Icon core-arrow-circle-right.png"
+                  src="/img/icon-arrow-circle-right-red.svg"
                   alt="Arrow"
                   style={styles.exploreButtonIcon}
                 />
@@ -290,8 +290,8 @@ const styles = {
     marginRight: "8px",
   },
   exploreButtonIcon: {
-    width: "16px",
-    height: "16px",
+    width: "20px",
+    height: "20px",
     filter: "brightness(0) invert(1)",
   },
   aboutButton: {

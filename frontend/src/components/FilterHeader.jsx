@@ -86,7 +86,7 @@ export default function FilterHeader({
         </span>
 
         {/* Country (dropdown) */}
-        <div style={{ position: "relative", marginLeft: "1rem" }}>
+        <div style={{ position: "relative", marginLeft: "0.875rem" }}>
           <div
             onClick={() => {
               setOpenCountry((v) => !v);
@@ -111,11 +111,11 @@ export default function FilterHeader({
 
             {/* icon correcte (el teu) */}
             <img
-              src="/img/menuLateral/arrowDropDown.png"
+              src="/img/menuLateral/icon-chevron-circle-down.svg"
               alt="Open country menu"
               style={{
-                width: "0.69rem",
-                height: "0.69rem",
+                width: "16px",
+                height: "16px",
                 marginTop: "0.125rem",
                 transform: openCountry ? "rotate(-90deg)" : "rotate(0deg)",
                 transition: "transform 0.15s ease",
@@ -183,7 +183,7 @@ export default function FilterHeader({
         </div>
 
         {/* Type of library (dropdown) */}
-        <div style={{ position: "relative", marginLeft: "0.625rem" }}>
+        <div style={{ position: "relative", marginLeft: "0.875rem" }}>
           <div
             onClick={() => {
               setOpenLibraryType((v) => !v);
@@ -209,11 +209,11 @@ export default function FilterHeader({
             </span>
 
             <img
-              src="/img/menuLateral/arrowDropDown.png"
+              src="/img/menuLateral/icon-chevron-circle-down.svg"
               alt="Open library type menu"
               style={{
-                width: "0.69rem",
-                height: "0.69rem",
+                width: "16px",
+                height: "16px",
                 marginTop: "0.125rem",
                 transform: openLibraryType ? "rotate(-90deg)" : "rotate(0deg)",
                 transition: "transform 0.15s ease",
