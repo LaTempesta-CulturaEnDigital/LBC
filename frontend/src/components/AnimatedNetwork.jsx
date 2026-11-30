@@ -20,7 +20,7 @@ export default function AnimatedNetwork() {
     if (!customElements.get("lottie-player")) {
       const script = document.createElement("script");
       script.src =
-        "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
+        "https://unpkg.com/@lottiefiles/lottie-player@2.0.12/dist/lottie-player.js";
       script.onload = loadAnimation;
       document.head.appendChild(script);
     } else {
