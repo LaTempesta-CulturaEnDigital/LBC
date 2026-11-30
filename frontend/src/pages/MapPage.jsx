@@ -608,8 +608,10 @@ export default function MapPage() {
   useEffect(() => {
     const loadCountriesGeo = async () => {
       try {
-        const url =
-          "https://raw.githubusercontent.com/datasets/geo-countries/master/data/countries.geojson";
+        // Vendored copy of datasets/geo-countries (Natural Earth 10m), simplified
+        // with mapshaper (dp 10%, keep-shapes, precision 0.0001); each feature
+        // keeps its original full-resolution `bbox`.
+        const url = "/countries.geojson";
         const res = await fetch(url);
         if (!res.ok) throw new Error("No puc carregar el geojson de països");
 
@@ -621,7 +623,11 @@ export default function MapPage() {
           const name = f?.properties?.name;
           const iso2 = f?.properties?.["ISO3166-1-Alpha-2"];
           const iso3 = f?.properties?.["ISO3166-1-Alpha-3"];
-          const bbox = computeBBox(f.geometry);
+          // Prefer the precomputed full-resolution bbox: the simplified
+          // geometry drops tiny islands, which would shrink some countries' bbox.
+          const bbox = Array.isArray(f.bbox)
+            ? [[f.bbox[0], f.bbox[1]], [f.bbox[2], f.bbox[3]]]
+            : computeBBox(f.geometry);
           if (!bbox) continue;
 
           if (name) index[normalize(name)] = bbox;
